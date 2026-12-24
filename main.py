@@ -1,8 +1,7 @@
 import os
 
-# v2: swapped the abstract snooze joke for a visual, relatable scene —
-# phone stuck to cheek, specific time, and "episode 47" as the punch ending.
-ENTRY = "Resolution: no phone in bed. Jan 1, 7:42 a.m.: woke with it stuck to my cheek, autoplaying 'How to Stop Scrolling in Bed,' episode 47."
+# chen picked option A: the confession breaks itself in real time.
+ENTRY = "Resolution: sleep early. Broke it writing this."
 
 
 def main() -> None:
